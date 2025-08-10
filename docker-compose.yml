@@ -1,0 +1,12 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: caprae-ma-platform:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    # Optional: name the container
+    container_name: caprae-ma-web

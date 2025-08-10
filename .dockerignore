@@ -1,0 +1,21 @@
+# Docker build context exclusions
+node_modules
+.next
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+*.local
+.env.local
+.env.development
+.env.test
+.env.production
+.git
+.gitignore
+.vscode
+.DS_Store
+.idea
+coverage
+logs
+**/node_modules
+**/.next
+
